@@ -9,7 +9,7 @@
     "formEndpoint": "",
     "showReferences": true,
     "sections": {
-      "news": true,
+      "news": false,
       "about": true,
       "education": true,
       "research": true,
@@ -414,5 +414,6 @@
       "title": "Assistant Professor, Dept. of CCE, IIUC",
       "email": "jiabul.hoque@iiuc.ac.bd"
     }
-  ]
+  ],
+  "_updated": "2026-12-30T17:59:17.158Z"
 }
