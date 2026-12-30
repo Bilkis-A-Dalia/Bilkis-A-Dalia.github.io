@@ -28,7 +28,7 @@
     "email": "bilkisadalia@gmail.com",
     "phone": "",
     "photo": "assets/img/profile.jpg",
-    "cv": "assets/cv/Bilkis_Akter_Dalia_CV.pdf",
+    "cv": "assets/cv/CV_Bilkis_Akter_Dalia.pdf",
     "about": "I am a Computer and Communication Engineering graduate from International Islamic University Chittagong. My research centres on machine learning and explainable AI, building models that are accurate and that people can actually interpret and trust.\n\nI have worked across the full data workflow, from preprocessing and feature analysis to training, validation and interpretation. I have applied it to climate-agriculture data (Aman rice yield prediction) and to large simulation datasets for perovskite solar cells. I also build the tooling around research, such as a cloud-deployed Django + PostgreSQL platform my lab uses daily.\n\nI am especially interested in time-series and tabular learning, trustworthy AI, and data-driven decisions for real-world problems.",
     "interests": [
       "Machine Learning",
@@ -415,5 +415,5 @@
       "email": "jiabul.hoque@iiuc.ac.bd"
     }
   ],
-  "_updated": "2026-12-30T18:03:21.727Z"
+  "_updated": "2026-12-30T18:07:11.207Z"
 }
