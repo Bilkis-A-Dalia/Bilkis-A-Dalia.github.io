@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Portfolio admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script>(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+</head>
+<body>
+
+  <!-- ===== Connect screen ===== -->
+  <main class="connect" id="connectView">
+    <div class="connect__box">
+      <p class="mono small muted">portfolio / admin</p>
+      <h1>Sign in to edit your portfolio</h1>
+      <p class="muted">Changes are saved straight to your GitHub repository, and the live site updates about a minute later.</p>
+
+      <form id="connectForm" class="stack">
+        <div class="row2">
+          <label>GitHub username (owner)<input name="owner" required placeholder="Bilkis-A-Dalia"></label>
+          <label>Repository<input name="repo" required placeholder="Bilkis-A-Dalia.github.io"></label>
+        </div>
+        <label>Branch<input name="branch" value="main" required></label>
+        <label>Access token
+          <input name="token" type="password" required autocomplete="off" placeholder="github_pat_…">
+          <span class="help">A fine-grained token with <b>Contents: Read and write</b> on this one repository.
+          <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create one ↗</a>.
+          It stays in this browser only and is never put in your site.</span>
+        </label>
+        <label class="check"><input type="checkbox" name="remember" checked> Keep me signed in on this device</label>
+        <button class="btn" type="submit">Connect</button>
+        <p class="status mono small" id="connectStatus" role="status"></p>
+      </form>
+
+      <details class="offline">
+        <summary>No GitHub yet? Edit offline</summary>
+        <p class="muted small">Loads the content from this folder. You can add and edit everything, then press <b>Download content.json</b>
+        and replace <code>data/content.json</code> with the downloaded file. File uploads need GitHub; offline you type the file path instead.</p>
+        <button class="btn btn--ghost" id="offlineBtn" type="button">Open offline editor</button>
+      </details>
+    </div>
+  </main>
+
+  <!-- ===== Editor ===== -->
+  <div class="app" id="appView" hidden>
+    <aside class="side">
+      <div class="side__head">
+        <a href="../" target="_blank" rel="noopener" class="mono small">← view site</a>
+        <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      </div>
+      <nav id="sideNav" class="side__nav"></nav>
+      <div class="side__foot mono small">
+        <div id="repoLabel" class="muted"></div>
+        <button class="link" id="signOut">sign out</button>
+      </div>
+    </aside>
+
+    <section class="main">
+      <header class="bar">
+        <button class="icon-btn menu" id="sideToggle" aria-label="Menu">☰</button>
+        <h1 id="viewTitle">Dashboard</h1>
+        <span class="pill" id="dirtyPill" hidden>unsaved changes</span>
+        <div class="bar__actions">
+          <button class="btn btn--ghost btn--small" id="previewBtn" title="See your unsaved changes on the site">Preview</button>
+          <button class="btn btn--ghost btn--small" id="downloadBtn">Download content.json</button>
+          <button class="btn btn--small" id="saveBtn">Save &amp; publish</button>
+        </div>
+      </header>
+      <div class="view" id="view"></div>
+    </section>
+  </div>
+
+  <!-- Item editor -->
+  <dialog class="editor" id="editor">
+    <form method="dialog" id="editorForm">
+      <header class="editor__head">
+        <h2 id="editorTitle">Edit</h2>
+        <button class="icon-btn" value="cancel" aria-label="Close">✕</button>
+      </header>
+      <div class="editor__body" id="editorBody"></div>
+      <footer class="editor__foot">
+        <button class="btn btn--ghost" value="cancel">Cancel</button>
+        <button class="btn" value="ok" id="editorOk">Done</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

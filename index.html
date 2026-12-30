@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilkis Akter Dalia — Portfolio</title>
+  <meta name="description" content="Portfolio of Bilkis Akter Dalia: Computer & Communication Engineer working on machine learning, explainable AI and IoT.">
+  <meta property="og:title" content="Bilkis Akter Dalia — Portfolio">
+  <meta property="og:description" content="Research, projects, publications, activities and certificates.">
+  <meta property="og:image" content="assets/img/profile.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232563eb'/><text x='16' y='22' font-family='monospace' font-size='15' fill='white' text-anchor='middle'>bd</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () { try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {} })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="preview-bar" id="previewBar" hidden>Preview of unsaved changes from the admin panel · <a href="./">view live site</a></div>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a href="#top" class="brand" id="brand"></a>
+      <nav class="nav" id="nav" aria-label="Sections"></nav>
+      <div class="topbar__actions">
+        <button class="kbd-btn" id="paletteBtn" title="Search (Ctrl+K)"><span>Search</span><kbd>Ctrl K</kbd></button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn--small" id="cvTop" download>CV&nbsp;↓</a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero__bg" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span><span class="blob blob--3"></span></div>
+      <div class="hero__text">
+        <p class="mono muted" id="heroStatus"></p>
+        <h1 id="heroName"></h1>
+        <p class="hero__role" id="heroRole"></p>
+        <p class="hero__tagline" id="heroTagline"></p>
+        <p class="typed" id="typed" aria-hidden="true"></p>
+        <div class="hero__cta">
+          <a class="btn" id="cvHero" download>Download CV</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+        <ul class="links" id="heroLinks"></ul>
+      </div>
+      <figure class="hero__photo" id="heroPhoto"></figure>
+      <dl class="stats" id="stats"></dl>
+    </section>
+
+    <section class="section wrap" id="news" data-title="Updates">
+      <h2 class="section__title"><span></span>Recent updates</h2>
+      <ol class="news" id="newsList"></ol>
+      <button class="link-btn mono small" id="newsMore" hidden>show all updates ↓</button>
+    </section>
+
+    <section class="section wrap" id="about" data-title="About">
+      <h2 class="section__title"><span></span>About</h2>
+      <div class="about">
+        <div class="about__body" id="aboutBody"></div>
+        <aside class="about__side">
+          <h3 class="mono label">Interests</h3>
+          <ul class="chips" id="interests"></ul>
+          <h3 class="mono label">Languages</h3>
+          <ul class="plain" id="languages"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section wrap" id="education" data-title="Education">
+      <h2 class="section__title"><span></span>Education</h2>
+      <ol class="timeline" id="educationList"></ol>
+    </section>
+
+    <section class="section wrap" id="research" data-title="Research">
+      <h2 class="section__title"><span></span>Research &amp; Experience</h2>
+      <ol class="timeline" id="experienceList"></ol>
+      <div id="pubBlock">
+        <h3 class="sub">Publications</h3>
+        <ol class="pubs" id="pubList"></ol>
+      </div>
+      <div id="teachBlock">
+        <h3 class="sub">Teaching</h3>
+        <ol class="timeline timeline--compact" id="teachingList"></ol>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects" data-title="Projects">
+      <h2 class="section__title"><span></span>Projects</h2>
+      <div class="filters" id="projectFilters" role="tablist" aria-label="Filter projects"></div>
+      <div class="cards" id="projectList"></div>
+
+      <div id="githubBlock" hidden>
+        <h3 class="sub">On GitHub <a class="mono small" id="ghProfile" target="_blank" rel="noopener">view profile ↗</a></h3>
+        <div class="gh-summary" id="ghSummary"></div>
+        <div class="repo-tools">
+          <div class="filters" id="repoFilters" aria-label="Filter repositories by language"></div>
+          <input class="search" id="repoSearch" type="search" placeholder="Search repositories…" aria-label="Search repositories">
+        </div>
+        <div class="repos" id="repoList"><p class="muted">Loading repositories…</p></div>
+        <button class="btn btn--ghost btn--small repos-more" id="reposMore" hidden></button>
+      </div>
+    </section>
+
+    <section class="section wrap" id="activities" data-title="Activities">
+      <h2 class="section__title"><span></span>Activities &amp; Certificates</h2>
+      <div class="toolbar">
+        <div class="filters" id="activityFilters" role="tablist" aria-label="Filter activities"></div>
+        <input class="search" id="activitySearch" type="search" placeholder="Search activities…" aria-label="Search activities">
+      </div>
+      <ul class="activities" id="activityList"></ul>
+      <p class="muted small" id="activityEmpty" hidden>Nothing matches that search.</p>
+    </section>
+
+    <section class="section wrap" id="skills" data-title="Skills">
+      <h2 class="section__title"><span></span>Skills</h2>
+      <div class="skills" id="skillList"></div>
+    </section>
+
+    <section class="section wrap" id="contact" data-title="Contact">
+      <h2 class="section__title"><span></span>Contact</h2>
+      <div class="contact">
+        <div>
+          <p class="lead">Questions about my research, a collaboration, or a graduate position? Send a message and I'll reply by email.</p>
+          <ul class="plain contact__list" id="contactList"></ul>
+          <div id="refBlock">
+            <h3 class="mono label">References</h3>
+            <ul class="plain refs" id="refList"></ul>
+          </div>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Subject<input name="subject"></label>
+          <label>Message<textarea name="message" rows="6" required></textarea></label>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" type="submit">Send message</button>
+          <p class="form__status mono small" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span id="footerText"></span>
+      <span class="footer__links"><a href="#top" class="mono small">back to top ↑</a></span>
+    </div>
+  </footer>
+
+  <!-- Media viewer: certificates + photo galleries -->
+  <dialog class="viewer" id="viewer">
+    <div class="viewer__head">
+      <strong id="viewerTitle"></strong>
+      <div>
+        <span class="mono small muted" id="viewerCount"></span>
+        <a class="mono small" id="viewerOpen" target="_blank" rel="noopener">open ↗</a>
+        <button class="icon-btn" id="viewerClose" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="viewer__body" id="viewerBody"></div>
+    <button class="viewer__nav viewer__nav--prev" id="viewerPrev" aria-label="Previous">‹</button>
+    <button class="viewer__nav viewer__nav--next" id="viewerNext" aria-label="Next">›</button>
+  </dialog>
+
+  <!-- Project detail -->
+  <dialog class="sheet" id="projectSheet">
+    <button class="icon-btn sheet__close" data-close aria-label="Close">✕</button>
+    <div id="projectSheetBody"></div>
+  </dialog>
+
+  <!-- Command palette -->
+  <dialog class="palette" id="palette">
+    <input id="paletteInput" placeholder="Jump to a section, project, publication, certificate…" autocomplete="off" aria-label="Search">
+    <ul id="paletteList" role="listbox"></ul>
+    <p class="palette__hint mono small">↑ ↓ to move · Enter to open · Esc to close</p>
+  </dialog>
+
+  <noscript><p class="wrap">This portfolio needs JavaScript enabled to load its content.</p></noscript>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

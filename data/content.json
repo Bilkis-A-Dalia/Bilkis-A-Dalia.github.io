@@ -1,0 +1,418 @@
+{
+  "settings": {
+    "siteTitle": "Bilkis Akter Dalia — Portfolio",
+    "shortName": "bilkis.dalia",
+    "githubUser": "Bilkis-A-Dalia",
+    "showRepos": true,
+    "maxRepos": 6,
+    "hideRepos": [],
+    "formEndpoint": "",
+    "showReferences": true,
+    "sections": {
+      "news": true,
+      "about": true,
+      "education": true,
+      "research": true,
+      "projects": true,
+      "activities": true,
+      "skills": true,
+      "contact": true
+    }
+  },
+  "profile": {
+    "name": "Bilkis Akter Dalia",
+    "role": "Computer & Communication Engineer",
+    "tagline": "Machine learning · Explainable AI · IoT & secure intelligent systems",
+    "status": "Research Assistant at MRSL, IIUC · Open to graduate study opportunities",
+    "location": "Chattogram, Bangladesh",
+    "email": "bilkisadalia@gmail.com",
+    "phone": "",
+    "photo": "assets/img/profile.jpg",
+    "cv": "assets/cv/Bilkis_Akter_Dalia_CV.pdf",
+    "about": "I am a Computer and Communication Engineering graduate from International Islamic University Chittagong. My research centres on machine learning and explainable AI, building models that are accurate and that people can actually interpret and trust.\n\nI have worked across the full data workflow, from preprocessing and feature analysis to training, validation and interpretation. I have applied it to climate-agriculture data (Aman rice yield prediction) and to large simulation datasets for perovskite solar cells. I also build the tooling around research, such as a cloud-deployed Django + PostgreSQL platform my lab uses daily.\n\nI am especially interested in time-series and tabular learning, trustworthy AI, and data-driven decisions for real-world problems.",
+    "interests": [
+      "Machine Learning",
+      "Explainable AI",
+      "Tabular & Time-series DL",
+      "IoT",
+      "Scientific Computing"
+    ]
+  },
+  "social": {
+    "github": "https://github.com/Bilkis-A-Dalia",
+    "linkedin": "https://linkedin.com/in/bilkis-akter-dalia",
+    "scholar": "",
+    "orcid": "",
+    "researchgate": "",
+    "facebook": "",
+    "x": ""
+  },
+  "news": [
+    {
+      "date": "2026-12",
+      "title": "Portfolio launched",
+      "text": "This site now collects my research, projects, activities and certificates in one place.",
+      "link": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Computer and Communication Engineering",
+      "institution": "International Islamic University Chittagong (IIUC)",
+      "location": "Chattogram, Bangladesh",
+      "period": "Jan 2022 – Dec 2025",
+      "result": "CGPA 3.845 / 4.00",
+      "details": "Thesis: “Enhancing Aman Rice Yield of Bangladesh Under Climate Variability: Integrating Meteorological Factors with Machine Learning Models”"
+    },
+    {
+      "degree": "Higher Secondary Certificate (Science)",
+      "institution": "Islamia Degree College",
+      "location": "Chattogram, Bangladesh",
+      "period": "2021",
+      "result": "",
+      "details": ""
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "CEFR B2",
+      "note": "IELTS 6.5 overall (L 6.5 · R 7.0 · W 6.0 · S 7.0), Dec 2026"
+    },
+    {
+      "name": "Bangla",
+      "level": "Native",
+      "note": ""
+    }
+  ],
+  "experience": [
+    {
+      "title": "Research Assistant",
+      "org": "Materials Research & Simulation Lab (MRSL), Dept. of EEE, IIUC",
+      "period": "Nov 2025 – Present",
+      "supervisor": "Dr. Md. Zahid Hasan, Associate Professor & Director, MRSL",
+      "points": [
+        "Lead the ML/DL components of the group’s DFT–SCAPS-1D–ML workflow for lead-free double-perovskite solar cells.",
+        "Built a platform that automates the path from DFT band-structure analysis to SCAPS-1D inputs: symmetry-directed CBM/VBM detection, parabolic band fitting for effective masses, densities of states and mobilities.",
+        "Developed it with Django and PostgreSQL and deployed it on the cloud. It is now a shared group resource replacing manual data extraction."
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "role": "Teaching Assistant",
+      "course": "Computer Fundamentals & Programming Sessional (CCE-1106)",
+      "org": "CCE, IIUC",
+      "period": "Aut 2024 – Spr 2026"
+    },
+    {
+      "role": "Teaching Assistant",
+      "course": "Digital Communication Engineering Sessional (CCE-3612)",
+      "org": "CCE, IIUC",
+      "period": "Spr 2025 – Aut 2025"
+    },
+    {
+      "role": "Teaching Assistant",
+      "course": "Data Comm. & Computer Networking Sessional (CCE-4702)",
+      "org": "CCE, IIUC",
+      "period": "Aut 2025 – Spr 2026"
+    }
+  ],
+  "publications": [
+    {
+      "authors": "B. A. Dalia et al.",
+      "title": "An Integrated DFT–SCAPS–Machine Learning Framework for Performance Optimization of Lead-Free K2SnCl6 Perovskite Solar Cells",
+      "venue": "Journal of Power Sources, Elsevier (SCIE, Q1)",
+      "year": "2026",
+      "status": "Under review",
+      "type": "Journal",
+      "doi": "",
+      "pdf": "",
+      "code": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "DFT–SCAPS–ML Framework for Lead-Free K2SnCl6 Solar Cells",
+      "category": "Research",
+      "year": "2025–26",
+      "summary": "Screened 28 ETL/HTL combinations to find the optimal FTO/SnS2/K2SnCl6/CBTS/Au architecture (champion PCE 24.88% under AM1.5G). Benchmarked eight tabular deep-learning architectures on a 6,561-point SCAPS-1D dataset. The tuned TabTransformer surrogate reached an average R² of 0.9987, and its generalisation was checked with leave-one-level-out CV, Kernel-SHAP and Sobol sensitivity analysis.",
+      "tags": [
+        "Python",
+        "TabTransformer",
+        "SHAP",
+        "Sobol",
+        "SCAPS-1D",
+        "DFT"
+      ],
+      "repo": "",
+      "link": "",
+      "image": "",
+      "details": "",
+      "gallery": [],
+      "featured": true
+    },
+    {
+      "title": "Aman Rice Yield Prediction under Climate Variability",
+      "category": "Research",
+      "year": "2025",
+      "summary": "B.Sc. thesis. Random Forest, XGBoost and GRU models predicting Aman rice yield in Bangladesh from meteorological and environmental data, with explainable-AI analysis of how temperature, humidity and rainfall drive the predictions.",
+      "tags": [
+        "Random Forest",
+        "XGBoost",
+        "GRU",
+        "XAI",
+        "Time series"
+      ],
+      "repo": "",
+      "link": "",
+      "image": "",
+      "details": "",
+      "gallery": [],
+      "featured": true
+    },
+    {
+      "title": "DFT → SCAPS-1D Parameter Platform",
+      "category": "Web",
+      "year": "2025",
+      "summary": "Cloud-deployed web platform for MRSL that turns first-principles band-structure output into reproducible SCAPS-1D input parameters (effective masses, DOS, mobilities).",
+      "tags": [
+        "Django",
+        "PostgreSQL",
+        "Python",
+        "Cloud"
+      ],
+      "repo": "",
+      "link": "",
+      "image": "",
+      "details": "",
+      "gallery": [],
+      "featured": false
+    },
+    {
+      "title": "Smart Portable Subject-Based Attendance System",
+      "category": "IoT",
+      "year": "2024",
+      "summary": "ESP32 + fingerprint attendance device with Wi-Fi, a PHP/MySQL REST API and a self-hosted dashboard. 99.2% GAR, 0.00% FAR and 1.8 s average latency across five subjects, for a prototype cost under USD 20.",
+      "tags": [
+        "ESP32",
+        "Embedded C",
+        "PHP",
+        "MySQL",
+        "REST API"
+      ],
+      "repo": "",
+      "link": "",
+      "image": "",
+      "details": "",
+      "gallery": [],
+      "featured": false
+    }
+  ],
+  "activities": [
+    {
+      "type": "Volunteering",
+      "title": "Vice-Chairperson",
+      "org": "IEEE IIUC Student Branch",
+      "period": "Aug 2025 – Sep 2026",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Volunteering",
+      "title": "Deputy Campus Director",
+      "org": "Hult Prize at IIUC",
+      "period": "Aug 2025 – Sep 2026",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Volunteering",
+      "title": "Webmaster",
+      "org": "IEEE IIUC SB WIE Affinity Group",
+      "period": "Oct 2024 – Sep 2025",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Volunteering",
+      "title": "Vice-Chairperson",
+      "org": "IEEE ComSoc IIUC Student Branch Chapter",
+      "period": "Sep 2024 – Sep 2025",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Volunteering",
+      "title": "I.T. & Media Department Head",
+      "org": "Hult Prize at IIUC",
+      "period": "Nov 2024 – Feb 2025",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Volunteering",
+      "title": "Program Executive",
+      "org": "IEEE ComSoc IIUC Student Branch Chapter",
+      "period": "Sep 2023 – Sep 2024",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Volunteering",
+      "title": "Finance Convenor",
+      "org": "CCE Club Female Chapter, IIUC",
+      "period": "Jan 2023 – Sep 2023",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Training",
+      "title": "Training Program on Internet of Things (IoT)",
+      "org": "mPair Technologies Limited",
+      "period": "2025",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Workshop",
+      "title": "Mars Rover Challenge Experts — “RoverX”",
+      "org": "IIUC",
+      "period": "2025",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Workshop",
+      "title": "Game Development — “GameX 1.0”",
+      "org": "IIUC",
+      "period": "2022",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Award",
+      "title": "Best Rookie Team, Inter Semester Programming Contest",
+      "org": "IIUC",
+      "period": "2022",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Course",
+      "title": "CSE Fundamentals",
+      "org": "Phitron",
+      "period": "",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    },
+    {
+      "type": "Course",
+      "title": "Professional Graphic Design",
+      "org": "Creative IT",
+      "period": "",
+      "description": "",
+      "certificate": "",
+      "link": "",
+      "photos": []
+    }
+  ],
+  "skills": [
+    {
+      "group": "Programming",
+      "items": [
+        "Python",
+        "C",
+        "C++",
+        "Java",
+        "JavaScript"
+      ]
+    },
+    {
+      "group": "ML / Data",
+      "items": [
+        "Random Forest",
+        "XGBoost",
+        "GRU",
+        "TabTransformer",
+        "SHAP / XAI",
+        "Sobol sensitivity"
+      ]
+    },
+    {
+      "group": "Web",
+      "items": [
+        "Django",
+        "REST API",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "PostgreSQL",
+        "MySQL"
+      ]
+    },
+    {
+      "group": "Embedded & Networks",
+      "items": [
+        "ESP32",
+        "Arduino IDE",
+        "Proteus",
+        "Cisco Packet Tracer"
+      ]
+    },
+    {
+      "group": "Core CS",
+      "items": [
+        "Data Structures & Algorithms",
+        "OOP",
+        "Git"
+      ]
+    },
+    {
+      "group": "Tools & Design",
+      "items": [
+        "MATLAB",
+        "AutoCAD",
+        "VS Code",
+        "Adobe Illustrator",
+        "Adobe Photoshop"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Dr. Md. Zahid Hasan",
+      "title": "Associate Professor, Dept. of EEE, IIUC",
+      "email": "zahidhasan02@iiuc.ac.bd"
+    },
+    {
+      "name": "Md. Jiabul Hoque",
+      "title": "Assistant Professor, Dept. of CCE, IIUC",
+      "email": "jiabul.hoque@iiuc.ac.bd"
+    }
+  ]
+}
