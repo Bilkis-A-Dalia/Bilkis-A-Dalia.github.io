@@ -9,7 +9,7 @@
     "formEndpoint": "",
     "showReferences": true,
     "sections": {
-      "news": false,
+      "news": true,
       "about": true,
       "education": true,
       "research": true,
@@ -415,5 +415,5 @@
       "email": "jiabul.hoque@iiuc.ac.bd"
     }
   ],
-  "_updated": "2026-12-30T17:59:17.158Z"
+  "_updated": "2026-12-30T17:59:42.054Z"
 }
