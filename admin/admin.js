@@ -51,7 +51,7 @@
       { k: "github", label: "GitHub", type: "url" }, { k: "linkedin", label: "LinkedIn", type: "url" },
       { k: "scholar", label: "Google Scholar", type: "url" }, { k: "orcid", label: "ORCID", type: "url" },
       { k: "researchgate", label: "ResearchGate", type: "url" }, { k: "facebook", label: "Facebook", type: "url" },
-      { k: "x", label: "X / Twitter", type: "url" }, { k: "website", label: "Other website", type: "url" }
+      { k: "x", label: "X / Twitter", type: "url" }, { k: "behance", label: "Behance", type: "url" }, { k: "website", label: "Other website", type: "url" }
     ] },
     { key: "news", label: "Updates", kind: "list", noun: "update",
       title: (x) => x.title, sub: (x) => x.date, sort: "date",
