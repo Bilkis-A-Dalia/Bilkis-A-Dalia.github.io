@@ -312,6 +312,24 @@
       "image": "",
       "gallery": [],
       "featured": false
+    },
+    {
+      "title": "Django Blog: Multi-author Blog Platform",
+      "category": "Web",
+      "year": "2024",
+      "summary": "A Django blog where authors register, log in and publish posts organised by category, with post editing and deletion limited to signed-in users.",
+      "details": "",
+      "tags": [
+        "Django",
+        "Python",
+        "HTML",
+        "CSS"
+      ],
+      "repo": "https://github.com/Bilkis-A-Dalia/Blog_project",
+      "link": "https://blog-project-yxbj.onrender.com",
+      "image": "",
+      "gallery": [],
+      "featured": false
     }
   ],
   "activities": [
@@ -520,5 +538,5 @@
       "email": "jiabul.hoque@iiuc.ac.bd"
     }
   ],
-  "_updated": "2027-01-02T06:15:18.892Z"
+  "_updated": "2027-01-02T06:31:21.654Z"
 }
