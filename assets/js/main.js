@@ -107,7 +107,7 @@
     }
 
     const socialDefs = [["github", "github"], ["linkedin", "linkedin"], ["scholar", "google scholar"], ["orcid", "orcid"],
-      ["researchgate", "researchgate"], ["facebook", "facebook"], ["x", "x"], ["website", "website"]];
+      ["researchgate", "researchgate"], ["facebook", "facebook"], ["x", "x"], ["behance", "behance"], ["website", "website"]];
     const socials = socialDefs.filter(([k]) => has(S[k])).map(([k, label]) => `<li><a href="${esc(S[k])}" ${EXT}>${label} ↗</a></li>`);
     if (has(P.email)) socials.push(`<li><a href="mailto:${esc(P.email)}">email ↗</a></li>`);
     $("#heroLinks").innerHTML = socials.join("");
