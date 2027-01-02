@@ -335,6 +335,16 @@
   "activities": [
     {
       "type": "Volunteering",
+      "title": "Core Organiser, IEEE EPIC 2026",
+      "org": "IEEE IIUC Student Branch",
+      "period": "2026",
+      "description": "Core organiser of the Engineering Professional and Industrial Conference (EPIC 2026), as Vice Chairperson (Technical).",
+      "certificate": "assets/uploads/certificates/20270102-core-organiser-of-epic-sb-certificate-ulrm.pdf",
+      "photos": [],
+      "link": ""
+    },
+    {
+      "type": "Volunteering",
       "title": "Vice-Chairperson",
       "org": "IEEE IIUC Student Branch",
       "period": "Aug 2025 – Sep 2026",
@@ -359,7 +369,7 @@
       "org": "IEEE IIUC SB WIE Affinity Group",
       "period": "Oct 2024 – Sep 2025",
       "description": "",
-      "certificate": "",
+      "certificate": "assets/uploads/certificates/20270102-wie-affinity-group-webmaster-certificate-mgsc.pdf",
       "link": "",
       "photos": []
     },
@@ -369,7 +379,7 @@
       "org": "IEEE ComSoc IIUC Student Branch Chapter",
       "period": "Sep 2024 – Sep 2025",
       "description": "",
-      "certificate": "",
+      "certificate": "assets/uploads/certificates/20270102-comsoc-vice-chairperson-certificate-gyo4.pdf",
       "link": "",
       "photos": []
     },
@@ -389,7 +399,7 @@
       "org": "IEEE ComSoc IIUC Student Branch Chapter",
       "period": "Sep 2023 – Sep 2024",
       "description": "",
-      "certificate": "",
+      "certificate": "assets/uploads/certificates/20270102-comsoc-program-executive-certificate-pq5a.pdf",
       "link": "",
       "photos": []
     },
@@ -404,22 +414,32 @@
       "photos": []
     },
     {
+      "type": "Volunteering",
+      "title": "Volunteer, ICISET 2022",
+      "org": "International Islamic University Chittagong",
+      "period": "Feb 2022",
+      "description": "Volunteered at the 3rd International Conference on Innovations in Science, Engineering and Technology (ICISET 2022), 25–28 February 2022.",
+      "certificate": "assets/uploads/certificates/20270102-iciset-2022-volunteer-certificate-9mt8.pdf",
+      "photos": [],
+      "link": ""
+    },
+    {
       "type": "Training",
       "title": "Training Program on Internet of Things (IoT)",
       "org": "mPair Technologies Limited",
       "period": "2025",
       "description": "",
-      "certificate": "",
+      "certificate": "assets/uploads/certificates/20270102-mpair-training-certificate-cees.pdf",
       "link": "",
       "photos": []
     },
     {
-      "type": "Workshop",
-      "title": "Mars Rover Challenge Experts — “RoverX”",
-      "org": "IIUC",
-      "period": "2025",
-      "description": "",
-      "certificate": "",
+      "type": "Seminar",
+      "title": "RoverX: A Seminar with Mars Rover Challenge Experts",
+      "org": "IEEE IIUC Student Branch",
+      "period": "Jun 2025",
+      "description": "Served as a volunteer, helping coordinate the seminar.",
+      "certificate": "assets/uploads/certificates/20270102-roverx-volunteer-certificate-1j9j.pdf",
       "link": "",
       "photos": []
     },
@@ -436,10 +456,10 @@
     {
       "type": "Award",
       "title": "Best Rookie Team, Inter Semester Programming Contest",
-      "org": "IIUC",
-      "period": "2022",
-      "description": "",
-      "certificate": "",
+      "org": "CCE Club, IIUC",
+      "period": "Mar 2022",
+      "description": "Competed with Team DIE on 28 March 2022. The attached certificate is the participation certificate.",
+      "certificate": "assets/uploads/certificates/20270102-programming-contest-2022-certificate-cfxa.pdf",
       "link": "",
       "photos": []
     },
@@ -447,9 +467,9 @@
       "type": "Course",
       "title": "CSE Fundamentals",
       "org": "Phitron",
-      "period": "",
-      "description": "",
-      "certificate": "",
+      "period": "Spring 2023",
+      "description": "Completed with a CGPA of 4.0.",
+      "certificate": "assets/uploads/certificates/20270102-phitron-certificate-sm87.pdf",
       "link": "",
       "photos": []
     },
@@ -538,5 +558,5 @@
       "email": "jiabul.hoque@iiuc.ac.bd"
     }
   ],
-  "_updated": "2027-01-02T06:31:21.654Z"
+  "_updated": "2027-01-02T06:42:32.154Z"
 }
