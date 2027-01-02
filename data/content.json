@@ -207,6 +207,59 @@
       "details": "",
       "gallery": [],
       "featured": false
+    },
+    {
+      "title": "CareAncestry: Healthcare Service Platform",
+      "category": "Web",
+      "year": "2024",
+      "summary": "A healthcare platform where patients can browse services and doctors, filter by designation and specialization, search, and read client reviews. Django backend with a separate HTML/CSS/JavaScript frontend.",
+      "details": "",
+      "tags": [
+        "Django",
+        "Python",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "repo": "https://github.com/Bilkis-A-Dalia/CareAncestry",
+      "link": "https://careancestry-fronend.onrender.com",
+      "image": "",
+      "gallery": [],
+      "featured": false
+    },
+    {
+      "title": "FlavorFusion Delights: Restaurant Website",
+      "category": "Web",
+      "year": "2024",
+      "summary": "A restaurant website with featured dishes, a specials page, and user registration and login, built with Django and deployed on Render.",
+      "details": "",
+      "tags": [
+        "Django",
+        "Python",
+        "HTML",
+        "CSS"
+      ],
+      "repo": "https://github.com/Bilkis-A-Dalia/Food_Shop",
+      "link": "https://flavorfusion-delights.onrender.com",
+      "image": "",
+      "gallery": [],
+      "featured": false
+    },
+    {
+      "title": "Fashion Quest: Product Storefront",
+      "category": "Web",
+      "year": "2023",
+      "summary": "A responsive storefront landing page showcasing Apple products with an image carousel and product highlights.",
+      "details": "",
+      "tags": [
+        "HTML",
+        "CSS"
+      ],
+      "repo": "https://github.com/Bilkis-A-Dalia/Fashion_Quest",
+      "link": "https://bilkis-a-dalia.github.io/Fashion_Quest/",
+      "image": "",
+      "gallery": [],
+      "featured": false
     }
   ],
   "activities": [
@@ -415,5 +468,5 @@
       "email": "jiabul.hoque@iiuc.ac.bd"
     }
   ],
-  "_updated": "2026-12-30T18:08:33.635Z"
+  "_updated": "2027-01-02T05:17:11.403Z"
 }
