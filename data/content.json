@@ -294,6 +294,24 @@
       "image": "",
       "gallery": [],
       "featured": false
+    },
+    {
+      "title": "PetPals: Pet Adoption & Care Platform",
+      "category": "Web",
+      "year": "2025",
+      "summary": "A Django platform connecting pet owners and adopters: browse pets by category, send adoption requests that owners accept or reject, chat one-to-one after acceptance, and share pet-care guides.",
+      "details": "",
+      "tags": [
+        "Django",
+        "Python",
+        "Bootstrap 5",
+        "SQLite"
+      ],
+      "repo": "https://github.com/Bilkis-A-Dalia/Petpals",
+      "link": "https://petpals-3fgu.onrender.com",
+      "image": "",
+      "gallery": [],
+      "featured": false
     }
   ],
   "activities": [
@@ -308,17 +326,17 @@
       "photos": []
     },
     {
-      "type": "Volunteering",
+      "type": "Extracurricular",
       "title": "Deputy Campus Director",
       "org": "Hult Prize at IIUC",
       "period": "Aug 2025 – Sep 2026",
       "description": "",
-      "certificate": "",
+      "certificate": "assets/uploads/certificates/20270102-hult-prize-deputy-campus-director-or37.pdf",
       "link": "",
       "photos": []
     },
     {
-      "type": "Volunteering",
+      "type": "Extracurricular",
       "title": "Webmaster",
       "org": "IEEE IIUC SB WIE Affinity Group",
       "period": "Oct 2024 – Sep 2025",
@@ -502,5 +520,5 @@
       "email": "jiabul.hoque@iiuc.ac.bd"
     }
   ],
-  "_updated": "2027-01-02T05:28:28.979Z"
+  "_updated": "2027-01-02T06:15:18.892Z"
 }
