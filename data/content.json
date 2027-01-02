@@ -260,6 +260,40 @@
       "image": "",
       "gallery": [],
       "featured": false
+    },
+    {
+      "title": "Amr Boi: Online Library",
+      "category": "Web",
+      "year": "2024",
+      "summary": "An online library where readers browse books by category, search the collection, and create an account to sign in.",
+      "details": "",
+      "tags": [
+        "Python",
+        "HTML",
+        "CSS"
+      ],
+      "repo": "https://github.com/Bilkis-A-Dalia/Amr_Boi",
+      "link": "https://amr-boi.onrender.com",
+      "image": "",
+      "gallery": [],
+      "featured": false
+    },
+    {
+      "title": "JobMaster: Job Portal",
+      "category": "Web",
+      "year": "2024",
+      "summary": "A job portal listing openings with company and start date, filterable by category and job type, with search, user registration and an on-site chat helper.",
+      "details": "",
+      "tags": [
+        "Python",
+        "HTML",
+        "CSS"
+      ],
+      "repo": "https://github.com/Bilkis-A-Dalia/JobMaster",
+      "link": "https://jobmaster-8u2u.onrender.com",
+      "image": "",
+      "gallery": [],
+      "featured": false
     }
   ],
   "activities": [
@@ -468,5 +502,5 @@
       "email": "jiabul.hoque@iiuc.ac.bd"
     }
   ],
-  "_updated": "2027-01-02T05:17:11.403Z"
+  "_updated": "2027-01-02T05:28:28.979Z"
 }
